@@ -1,8 +1,14 @@
 {
-  "cash": 43315.76344000001,
-  "position": null,
-  "total_trades": 14,
+  "cash": 68.93919000001188,
+  "position": {
+    "code": "159915",
+    "name": "创业板ETF",
+    "shares": 17500,
+    "cost": 2.471,
+    "buy_date": "2026-11-30"
+  },
+  "total_trades": 15,
   "start_date": "2026-07-21",
-  "last_trade_date": "2026-11-27",
-  "last_signal": "cash"
+  "last_trade_date": "2026-11-30",
+  "last_signal": "cyb"
 }
